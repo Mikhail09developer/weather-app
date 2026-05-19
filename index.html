@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🌤️ Weather App</h1>
+  <input type="text" id="city" placeholder="Enter city">
+  <button onclick="getWeather()">Search</button>
+  <button onclick="getLocationWeather()">📍 Use My Location</button>
+  <button onclick="toggleUnits()">°C / °F</button>
+
+  <div class="weather" id="weather"></div>
+  <div class="forecast" id="forecast"></div>
+  <div class="details" id="details"></div>
+  <div class="favorites" id="favorites"></div>
+
+  <!-- Rain/Snow animation layers -->
+  <div class="rain" id="rain"></div>
+  <div class="snow" id="snow"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
